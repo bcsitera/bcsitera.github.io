@@ -38,6 +38,8 @@ _Seega on see lahendus mõeldud Teie ettevõtte finantsosakonnas töötavatele p
   - Soetuse kuupäev
   - Kulumi %
   - jne (veel 10 välja)
+- Põhivara ajaloo lahendus
+  - Näitab põhivarade varasemaid asukohti ning vastutajaid.
 
 #### Erisoodustused
 - Lahendus Eesti erisoodustuste loogika automaatkannete jaoks ostudokumentidel
