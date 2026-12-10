@@ -1,6 +1,17 @@
 ---
 ---
 
+##### Version 26.0.26344.0 _(available from December 11, 2026)_
+- Added a **Fixed Asset History** feature.
+  - _Can be activated in FA setup with the field "**Enable FA History**"._
+    - _A history entry is created when the responsible employee, FA location, maintenance flag or maintenance vendor of a fixed asset is changed._
+    - _When saving the change, the "FA History" window opens. In it you can:_
+      - _specify the date and time when the change takes effect (by default, the work date and current time);_
+      - _review and, if necessary, specify new values._
+- Improved user experience for **Fringe Benefits** feature.
+  - _If the account selected as a fringe benefit tax account has no „Gen. Prod. Posting Group” or „VAT Prod. Posting Group”, the user is warned that posting the purchase document will fail._
+- Minor technical, non-functional improvements.  
+
 ##### Version 26.0.26284.0 _(available from October 12, 2026)_
 - Added the **Automatic Default Dimensions** feature.
   - _Makes possible the automatic creation of Default Dimensions for tables such as Item, Customer, Fixed Asset, Employee, etc. when a new record is created._
