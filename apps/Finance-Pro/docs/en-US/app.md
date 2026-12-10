@@ -37,7 +37,8 @@ _So this solution is for professionals working in Your company's finance departm
   - Acquisition Cost
   - Acquisition Date
   - Depreciation %
-  - etc (10 more fields)  
+  - etc (10 more fields)
+- History of Fixed Assets locations and responsible persons  
 
 #### Fringe benefits
 - Solution for Estonian "erisoodustused" logic on purchase documents
