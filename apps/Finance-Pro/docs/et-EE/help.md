@@ -6,6 +6,7 @@ Finance Pro lahendus laiendab standardset finantsfunktsionaalsust rakenduses Mic
 - [Partnerite kohesed saldod](#partnerite-kohesed-saldod)
 - [PR kannete lisateave](#pr-kannete-lisateave)
 - [Põhivarade kohene ülevaade](#põhivarade-kohene-ülevaade)
+- [Põhivarade ajalugu](#põhivarade-ajalugu)
 - [Erisoodustus](#erisoodustus-eesti-ettevõtetele)
 - [Kinnitamise tingimus ostudokumentidel](#kinnitamise-tingimus-ostudokumentidel)
 
@@ -134,6 +135,25 @@ Pearaamatu kannetele lisatakse järgmine teave:
 - Kui loendis on tuhandeid põhivarasid, võib loendi avamine olla aeglane (_kuna paljud neist väljadest on arvutatud ehk flowfieldid_). Sellisel juhul palun peidke väljad, mida te ei vaja.  
 <br>
   
+## Põhivarade ajalugu
+See funktsionaalsus võimaldab salvestada PV eest vastutava töötaja, asukoha ning hoolduse infot, selleks et säiliks auditeeritav ajalugu.  
+
+### Seadistamine
+- Avage **Põhivara seadistus** ning aktiveerige **Luba PV ajalugu**. PV ajalugu salvestatakse ainult siis, kui see väli on lubatud.
+
+### Kasutamine
+- Ajaloo kirje tekib siis, kui põhivaral muudetakse vastutavat töötajat, PV asukohta, hoolduse märget või hooldushankijat.
+- Muudatuse salvestamisel avaneb aken **PV ajalugu**. Selles saab:
+  - määrata, mis kuupäeval ja kellaajal muudatus jõustub (vaikimisi tööpäev ja praegune kellaaeg);
+  - üle vaadata ja vajadusel parandada uued väärtused.
+- Kui akent ei kinnitata OK-ga, jäävad põhivarale alles varasemad väärtused.
+- Jõustumise kuupäev ja kellaaeg on kohustuslikud. Need ei tohi olla varasemad kui põhivara viimase ajaloo kirje oma.
+- Kui muudatus tehakse ilma kasutajaliideseta või konfiguratsioonipaketi kaudu, aken ei avane. Siis salvestatakse muudatus töökuupäeva ja praeguse kellaajaga.  
+
+**Ajaloo vaatamine**
+- Põhivara kaardile ja põhivarade loendis on toiming **PV ajalugu**. See on nähtav ainult siis, kui **Luba PV ajalugu** on aktiveeritud.
+- Ajaloos on iga kirje kohta näha „Põhivara nr.”, „Põhivara kirjeldus”, „Alates kuupäev”, „Kuni kuupäev”, „Vastutav töötaja”, „PV asukoha kood”, „Hoolduses” ja „Hooldushankija nr.”.  
+<br>
 
 ## Erisoodustus (Eesti ettevõtetele)
 ### Seadistamine
