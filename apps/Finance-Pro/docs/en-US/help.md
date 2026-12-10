@@ -6,6 +6,7 @@ The Finance Pro Solution extends standard financial functionality in Microsoft D
 - [Instant balances of partners](#instant-balances-of-partners)
 - [G/L Entries extra info](#gl-entries-extra-info)
 - [Instant overview of Fixed Assets](#instant-overview-of-fixed-assets)
+- [Fixed Asset History](#fixed-asset-history)
 - [Fringe benefits](#fringe-benefits-for-estonian-companies)
 - [Approval Condition on Purchase Documents](#approval-condition-on-purchase-documents)
 
@@ -136,6 +137,26 @@ Following information is added to general ledger entries:
 - If the **FA Posting Date Filter** is added to the Fixed Asset List, the **Book Value** and **Acquisition Cost** will be calculated according to the specified filter.
   - _This makes it easy, for example, to view the fixed asset position as of the end of the previous year directly from the list._
 - If there are thousands of fixed assets in list, then opening the list might be slow (_since many of them are calculated aka flowfields_). In that case please hide the fields not needed.  
+<br>
+
+## Fixed Asset History
+This feature saves information about the employee responsible for a fixed asset, its location and its maintenance, so that the history can be audited.  
+
+### Setup
+- Open **Fixed Asset Setup** and turn on **Enable FA History**. FA history is saved only when this field is turned on.
+
+### Usage
+- A history entry is created when the responsible employee, FA location, maintenance flag or maintenance vendor of a fixed asset is changed.
+- When saving the change, the **FA History** window opens. In it you can:
+  - specify the date and time when the change takes effect (by default, the work date and current time);
+  - review and, if necessary, correct the new values.
+- If the window is not confirmed with OK, the fixed asset keeps its previous values.
+- The effective date and time are mandatory. They cannot be earlier than those of the latest history entry for the fixed asset.
+- If the change is made without a user interface or through a configuration package, the window does not open. The change is then saved with the work date and current time.  
+
+**Viewing the history**
+- The fixed asset card and the fixed asset list have the **FA History** action. It is visible only when **Enable FA History** is turned on.
+- For each history entry, you can see "Fixed Asset No.", "Fixed Asset Description", "From Date", "To Date", "Responsible Employee", "FA Location Code", "Under Maintenance" and "Maintenance Vendor No.".  
 <br>
 
 ## Fringe benefits (for Estonian companies)
