@@ -1,5 +1,16 @@
 ---
 ---
+##### Versioon 26.0.26344.0 _(saadaval al. 11.12.2026)_
+- Lisandus Põhivara ajaloo lahendus.
+  - _Aktiveeritav põhivara seadistusse väljalt „**Luba PV ajalugu**”._
+    - _Ajaloo kirje tekib siis, kui põhivaral muudetakse vastutavat töötajat, PV asukohta, hoolduse märget või hooldushankijat._
+    - _Muudatuse salvestamisel avaneb aken „PV ajalugu”. Selles saab:_
+      - _määrata, mis kuupäeval ja kellaajal muudatus jõustub (vaikimisi töökuupäev ja praegune kellaaeg);_
+      - _üle vaadata ja vajadusel määrata uued väärtused._
+- Lisatud erisoodustuste lahenduse kasutusmugavuse täiendused.
+  - _Kui erisoodustuse maksukontoks valitud kontol puudub „Üld.toote konteeringurühm” või „KM toote konteeringurühm” hoiatatakse kasutajat, et ostudokumendi konteerimisel tekib viga._
+- Väiksemad tehnilised mittefunktsionaalsed täiendused.  
+
 ##### Versioon 26.0.26284.0 _(saadaval al. 12.10.2026)_
 - Lisandus Automaatsete dimensioonide lahendus.
   - _Võimaldab nt Kauba, Kliendi, Põhivara, Töötaja jms tabelitele automaatselt vaikedimensioone luua uue kirje lisandumisel._
