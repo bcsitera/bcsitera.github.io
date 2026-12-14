@@ -1,5 +1,9 @@
 ---
 ---
+##### Versioon 26.0.26348.0 _(saadaval alates 14.12.2026)_
+
+- Täiendatud **Eelarve arvutamise seadistuse** loogika. Eelarvesummade uuendamisel eemaldatakse varasemad summad ja luuakse uued eelarvekanded vastavalt seadistusele.
+
 ##### Versioon 26.0.26320.0 _(saadaval al. 17.11.2026)_
 - Ühilduvus Business Central 29-ga.
 - Lisatud võimalus delegeerida lehel **Osturidade kinnitus kanded** mitu valitud kinnituskannet korraga.
