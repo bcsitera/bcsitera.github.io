@@ -1,5 +1,9 @@
 ---
 ---
+##### Version 26.0.26348.0 _(available from 14.12.2026)_
+
+- Improved the **Budget Split Setup** logic. When updating budget amounts, previous amounts are cleared and new budget entries are created according to the setup.
+
 ##### Version 26.0.26320.0 _(available from 17.11.2026)_
 - Compatibility with Business Central 29.
 - Added the ability to delegate multiple selected approval entries at once on the **Purchase Line Approval Entries** page.
