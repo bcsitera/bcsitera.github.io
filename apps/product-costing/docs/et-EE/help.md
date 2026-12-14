@@ -110,7 +110,6 @@ Arvestusliku omahinnaga arvelevõetud toodete omahinnad saame Business Centralis
 
 &#x09;2. Detailselt kululiikide lõikes
 
-##### 
 
 ##### **Proportsionaalne kaubaandmikukannete ümberhindamine**
 
@@ -143,13 +142,10 @@ Arvestusliku omahinnaga arvelevõetud toodete omahinnad saame Business Centralis
 |Nupp <**Konteeri automaatselt**>|Kui nupp on välja lülitatud, siis süsteem loob peale käivitamist automaatselt kanded Kauba ümberhindamise žurnaali töölehele koos jagatud summadega, kuid ei konteeri. Kui nupp on sisse lülitatud, siis tööleht konteeritakse automaatselt.|
 |Nupp <**Algse kande dok. nr.**>|Kui nupp on sisse lülitatud, siis tekib ümberhindamise kandele sama number, mis kaubaandmikukandel algselt konteeriti. Sellisel juhul ei täideta välja <**Dokumendi nr. konteerimiseks**>.|
 
-
-
-##### 
+ 
 
 ##### **Detailne kaubaandmikukannete ümberhindamine**
 
-###### 
 
 ###### **Detailse kaubaandmikukannete ümberhindamise käivitamise parameetrid:**
 
