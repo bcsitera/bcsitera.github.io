@@ -10,13 +10,13 @@ The Product Costing solution adds the following functionality to Microsoft Dynam
 ## **Table of Contents**
 * [Setup](#setup)
 * [Automatic Revaluation of Produced Items on Item Ledger Entries](#automatic-revaluation-of-produced-items-on-item-ledger-entries)
-  * Proportional revaluation of item ledger entries
-  * Detailed revaluation of item ledger entries
+  * [Proportional revaluation of item ledger entries](#proportional-revaluation-of-item-ledger-entries)
+  * [Detailed revaluation of item ledger entries](#detailed-revaluation-of-item-ledger-entries)
 * [Simulation of Product Costs](#simulation-of-product-costs)
-  * Managing simulated material costs
-  * Managing simulated resource costs
-  * Managing simulated work center costs
-  * Managing simulated machine center costs
+  * [Managing simulated material costs](#managing-simulated-material-costs)
+  * [Managing simulated resource costs](#managing-simulated-resource-costs)
+  * [Managing simulated work center costs](#managing-simulated-work-center-costs)
+  * [Managing simulated machine center costs](#managing-simulated-machine-center-costs)
 * [Simulation of Product Sales Prices](#simulation-of-product-sales-prices)
 * [Cost Price Report](#cost-price-report)
 

@@ -10,15 +10,15 @@ Toodete omahinnaarvestuse lahendus sisaldab Microsoft Dynamics 365 Business Cent
 ## **Sisukord**
 * [Seadistused](#seadistused)
 * [Arvelevõetud toodete omahindade automaatne ümberhindamine kaubaandmikukannetel](#arvelevõetud-toodete-omahindade-automaatne-ümberhindamine-kaubaandmikukannetel)
-  * Proportsionaalne kaubaandmikukannete ümberhindamine
-  * Detailne kaubaandmikukannete ümberhindamine
-* Toodete omahindade simuleerimine
-  * Materjalide simuleeritud kulu haldamine
-  * Ressursside simuleeritud kulu haldamine
-  * Töökeskuste simuleeritud kulude haldamine
-  * Masinakeskuste simuleeritud kulu haldamine
-* Toodete müügihindade simuleerimine
-* Omahinna aruanne
+  * [Proportsionaalne kaubaandmikukannete ümberhindamine](#proportsionaalne-kaubaandmikukannete-ümberhindamine)
+  * [Detailne kaubaandmikukannete ümberhindamine](#detailne-kaubaandmikukannete-ümberhindamine)
+* [Toodete omahindade simuleerimine](#toodete-omahindade-simuleerimine)
+  * [Materjalide simuleeritud kulu haldamine](#materjalide-simuleeritud-kulu-haldamine)
+  * [Ressursside simuleeritud kulu haldamine](#ressursside-simuleeritud-kulu-haldamine)
+  * [Töökeskuste simuleeritud kulu haldamine](#töökeskuste-simuleeritud-kulu-haldamine)
+  * [Masinakeskuste simuleeritud kulu haldamine](#masinakeskuste-simuleeritud-kulu-haldamine)
+* [Toodete müügihindade simuleerimine](#toodete-müügihindade-simuleerimine)
+* [Omahinna aruanne](#omahinna-aruanne)
 
 #### Seadistused
 Seadistused tehakse Business Centrali vormil <**Toote omahinna seadistus**>.
