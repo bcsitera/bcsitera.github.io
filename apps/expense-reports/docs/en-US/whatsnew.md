@@ -1,6 +1,11 @@
 ---
 ---
 
+##### Version 25.0.26349.0 _(available from December 15, 2026)_
+- Added deferral support to Expense Document lines.
+- Added the suffix "(CostPocket)" to page names to make them easier to distinguish _(e.g. "Expense Reports (CostPocket)")_.
+- HTTP requests for the extension (_Allow HttpClient Requests_) are now allowed automatically.  
+
 ##### Version 25.0.26230.0 _(available from August 19, 2026)_
 - Added the Due Date and Payment Reference fields to Expense Documents (including the corresponding functionality to populate these fields).
 - Added the option to limit the number of documents imported from CostPocket _(the corresponding field must be made visible through personalization in the setup page)_.

@@ -1,5 +1,10 @@
 ---
 ---
+##### Versioon 25.0.26349.0 _(saadaval al. 15.12.2026)_
+- Kuludokumendi reale on lisatud perioodistamise tugi.
+- Lehtede nimedele on lisatud täiendus "(CostPocket)", et neid oleks lihtsam eristada _(nt "Kuluaruanded (CostPocket)")_.
+- Laienduse HTTP päringud (_Allow HttpClient Requests_) lubatakse nüüd automaatselt.
+
 ##### Versioon 25.0.26230.0 _(saadaval al. 19.08.2025)_
 - Kuludokumendile lisatud väljad Maksetähtaeg ja Makse viide (ning vastav täitumise funktsionaalsus).
 - Lisatud võimalus piirata päritavate dokumentide arvu CostPocketist _(vastav väli tuleb seadistuses isikupärastamisega nähtavaks teha)_.
