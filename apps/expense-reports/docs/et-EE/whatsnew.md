@@ -1,7 +1,7 @@
 ---
 ---
 ##### Versioon 25.0.26349.0 _(saadaval al. 15.12.2026)_
-- Kuludokumendi reale on lisatud perioodistamise tugi.
+- Kuludokumendi reale on lisatud periodiseerimise tugi.
 - Lehtede nimedele on lisatud täiendus "(CostPocket)", et neid oleks lihtsam eristada _(nt "Kuluaruanded (CostPocket)")_.
 - Laienduse HTTP päringud (_Allow HttpClient Requests_) lubatakse nüüd automaatselt.
 
