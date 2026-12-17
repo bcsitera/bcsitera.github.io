@@ -1,6 +1,10 @@
 ---
 ---
 
+##### Version 25.0.26351.0 _(available from December 17, 2026)_
+- Source Type and Source No. (vendor information) are now posted to G/L entries.
+- Improvement related to deferrals.  
+
 ##### Version 25.0.26349.0 _(available from December 15, 2026)_
 - Added deferral support to Expense Document lines.
 - Added the suffix "(CostPocket)" to page names to make them easier to distinguish _(e.g. "Expense Reports (CostPocket)")_.

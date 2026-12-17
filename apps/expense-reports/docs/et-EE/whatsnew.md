@@ -1,5 +1,10 @@
 ---
 ---
+
+##### Versioon 25.0.26351.0 _(saadaval al. 17.12.2026)_
+- Allika liik ja nr. (hankija info) konteeritakse PR kannetele.
+- Periodiseerimisega seotud parendus.
+
 ##### Versioon 25.0.26349.0 _(saadaval al. 15.12.2026)_
 - Kuludokumendi reale on lisatud periodiseerimise tugi.
 - Lehtede nimedele on lisatud täiendus "(CostPocket)", et neid oleks lihtsam eristada _(nt "Kuluaruanded (CostPocket)")_.
